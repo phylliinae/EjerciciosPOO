@@ -1,0 +1,6 @@
+package SistemaGestionAeropuerto.dominio;
+
+public enum EstadoVuelo {
+    PROGRAMADO, ESPERANDO_RECURSO, ESPERANDO_PREPARACION,
+    ESPERANDO_PISTA, EN_OPERACION, FINALIZADO, CANCELADO
+}
