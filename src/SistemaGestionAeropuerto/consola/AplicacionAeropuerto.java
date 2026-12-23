@@ -68,12 +68,19 @@ public class AplicacionAeropuerto {
         String matricula = leerTexto("Matrícula: ");
         String modelo = leerTexto("Modelo: ");
         String unidad = "pasajeros";
+
         if (tipo == 3) { unidad = "kg"; }
+
         int capacidad = leerEntero("Capacidad en " + unidad + ": ", 1, 1000000);
+
         Aeronave aeronave;
-        if (tipo == 1) { aeronave = new AeronaveComercial(matricula, modelo, capacidad); }
-        else if (tipo == 2) { aeronave = new AeronavePrivada(matricula, modelo, capacidad); }
-        else { aeronave = new AeronaveCarga(matricula, modelo, capacidad); }
+
+        if (tipo == 1) {
+            aeronave = new AeronaveComercial(matricula, modelo, capacidad); }
+        else if (tipo == 2) {
+            aeronave = new AeronavePrivada(matricula, modelo, capacidad); }
+        else {
+            aeronave = new AeronaveCarga(matricula, modelo, capacidad); }
         System.out.println(aeropuerto.registrarAeronave(aeronave));
     }
     private void registrarVuelo() {
